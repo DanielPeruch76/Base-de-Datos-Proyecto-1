@@ -1,0 +1,131 @@
+-- ========================
+-- DATOS DE PRUEBA
+-- ========================
+
+-- 1. Unidades Académicas
+INSERT INTO unidad_academica VALUES (1, 'Escuela de Ciencias y Sistemas');
+INSERT INTO unidad_academica VALUES (2, 'Escuela de Mecánica');
+INSERT INTO unidad_academica VALUES (3, 'Escuela de Civil');
+
+-- 2. Carreras
+INSERT INTO carrera VALUES ('ISIST',  'Ingeniería en Ciencias y Sistemas',    1);
+INSERT INTO carrera VALUES ('IMECAN', 'Ingeniería Mecánica',                   2);
+INSERT INTO carrera VALUES ('IELECT', 'Ingeniería Mecánica Eléctrica',         2);
+INSERT INTO carrera VALUES ('ICIVIL', 'Ingeniería Civil',                      3);
+
+-- 3. Estudiantes
+INSERT INTO estudiante VALUES ('2020001', 'Carlos Andrés López Pérez',    5000.00, DATE '2001-03-15');
+INSERT INTO estudiante VALUES ('2020002', 'María José Ramírez García',    4500.00, DATE '2001-07-22');
+INSERT INTO estudiante VALUES ('2021001', 'Juan Pablo Méndez Torres',     3200.00, DATE '2002-01-10');
+INSERT INTO estudiante VALUES ('2021002', 'Ana Lucía Cifuentes Ruiz',     6000.00, DATE '2001-11-05');
+INSERT INTO estudiante VALUES ('2022001', 'Pedro Alvarado Castillo',      2800.00, DATE '2003-04-18');
+
+-- 4. Inscripciones
+INSERT INTO inscripcion VALUES ('ISIST',  '2020001', DATE '2020-01-15');
+INSERT INTO inscripcion VALUES ('ISIST',  '2020002', DATE '2020-01-15');
+INSERT INTO inscripcion VALUES ('ISIST',  '2021001', DATE '2021-01-14');
+INSERT INTO inscripcion VALUES ('IMECAN', '2021002', DATE '2021-01-14');
+INSERT INTO inscripcion VALUES ('ISIST',  '2022001', DATE '2022-01-13');
+-- Estudiante inscrito en 2 carreras (máximo permitido)
+INSERT INTO inscripcion VALUES ('IELECT', '2021002', DATE '2021-01-14');
+
+-- 5. Planes
+INSERT INTO plan VALUES ('ISIST',  'P2010', 'Plan 2010', 2010, 1, NULL, NULL, 212);
+INSERT INTO plan VALUES ('ISIST',  'P2023', 'Plan 2023', 2023, 1, NULL, NULL, 200);
+INSERT INTO plan VALUES ('IMECAN', 'P2015', 'Plan 2015', 2015, 1, NULL, NULL, 220);
+INSERT INTO plan VALUES ('IELECT', 'P2015', 'Plan 2015', 2015, 1, NULL, NULL, 215);
+
+-- 6. Cursos
+INSERT INTO curso VALUES ('MAT1', 'Matemática 1');
+INSERT INTO curso VALUES ('MAT2', 'Matemática 2');
+INSERT INTO curso VALUES ('FIS1', 'Física 1');
+INSERT INTO curso VALUES ('PROG1','Programación 1');
+INSERT INTO curso VALUES ('PROG2','Programación 2');
+INSERT INTO curso VALUES ('BD1',  'Sistemas de Bases de Datos 1');
+INSERT INTO curso VALUES ('SO1',  'Sistemas Operativos 1');
+INSERT INTO curso VALUES ('ALG',  'Algoritmos y Estructura de Datos');
+
+-- 7. Pensum (cursos del plan)
+-- Plan 2010 de Sistemas
+INSERT INTO pensum VALUES ('ISIST','P2010','MAT1', 'S', 5, 61, 31, NULL);
+INSERT INTO pensum VALUES ('ISIST','P2010','MAT2', 'S', 5, 61, 31, 'MAT1');
+INSERT INTO pensum VALUES ('ISIST','P2010','FIS1', 'S', 4, 61, 31, 'MAT1');
+INSERT INTO pensum VALUES ('ISIST','P2010','PROG1','S', 5, 61, 31, NULL);
+INSERT INTO pensum VALUES ('ISIST','P2010','PROG2','S', 5, 61, 31, 'PROG1');
+INSERT INTO pensum VALUES ('ISIST','P2010','ALG',  'S', 5, 61, 31, 'PROG1');
+INSERT INTO pensum VALUES ('ISIST','P2010','BD1',  'S', 5, 61, 31, 'PROG2');
+INSERT INTO pensum VALUES ('ISIST','P2010','SO1',  'S', 4, 61, 31, 'ALG');
+
+-- Plan 2015 de Mecánica
+INSERT INTO pensum VALUES ('IMECAN','P2015','MAT1','S', 5, 61, 31, NULL);
+INSERT INTO pensum VALUES ('IMECAN','P2015','FIS1','S', 4, 61, 31, 'MAT1');
+
+-- 8. Docentes
+INSERT INTO docente VALUES ('DOC001', 'Álvaro Giovanni Longo Morales', 8500.00);
+INSERT INTO docente VALUES ('DOC002', 'Heinz Ricardo Gómez Galindo',   6000.00);
+INSERT INTO docente VALUES ('DOC003', 'Sandra Lucía Chávez Morán',     7200.00);
+INSERT INTO docente VALUES ('DOC004', 'Roberto Carlos Díaz Estrada',   7800.00);
+
+-- 9. Edificios
+INSERT INTO edificio VALUES ('T1', 'Edificio T1');
+INSERT INTO edificio VALUES ('T2', 'Edificio T2');
+INSERT INTO edificio VALUES ('S11','Edificio S11');
+
+-- 10. Salones
+INSERT INTO salon VALUES ('T1',  'S101', 35);
+INSERT INTO salon VALUES ('T1',  'S102', 40);
+INSERT INTO salon VALUES ('T2',  'S201', 30);
+INSERT INTO salon VALUES ('S11', 'A',    50);
+INSERT INTO salon VALUES ('S11', 'B',    45);
+
+-- 11. Días
+INSERT INTO dia VALUES (1, 'Lunes');
+INSERT INTO dia VALUES (2, 'Martes');
+INSERT INTO dia VALUES (3, 'Miércoles');
+INSERT INTO dia VALUES (4, 'Jueves');
+INSERT INTO dia VALUES (5, 'Viernes');
+INSERT INTO dia VALUES (6, 'Sábado');
+
+-- 12. Períodos
+INSERT INTO periodo VALUES ('P1', '07:00', '08:00');
+INSERT INTO periodo VALUES ('P2', '08:00', '09:00');
+INSERT INTO periodo VALUES ('P3', '09:00', '10:00');
+INSERT INTO periodo VALUES ('P4', '13:00', '14:00');
+INSERT INTO periodo VALUES ('P5', '14:00', '15:00');
+INSERT INTO periodo VALUES ('P6', '18:00', '19:00');
+INSERT INTO periodo VALUES ('P7', '19:00', '20:00');
+
+-- 13. Secciones
+INSERT INTO seccion VALUES ('MAT1', 'A', 2025, 1, 'DOC001');
+INSERT INTO seccion VALUES ('MAT1', 'B', 2025, 1, 'DOC002');
+INSERT INTO seccion VALUES ('PROG1','A', 2025, 1, 'DOC003');
+INSERT INTO seccion VALUES ('BD1',  'A', 2025, 1, 'DOC001');
+INSERT INTO seccion VALUES ('ALG',  'A', 2025, 1, 'DOC004');
+INSERT INTO seccion VALUES ('PROG2','A', 2025, 1, 'DOC002');
+-- Secciones del semestre pasado (2024 ciclo 2)
+INSERT INTO seccion VALUES ('MAT1', 'A', 2024, 2, 'DOC001');
+INSERT INTO seccion VALUES ('PROG1','A', 2024, 2, 'DOC003');
+INSERT INTO seccion VALUES ('BD1',  'A', 2024, 2, 'DOC001');
+
+-- 14. Horarios de Sección
+INSERT INTO horario_seccion VALUES ('MAT1', 'A', 2025, 1, 'P1', 1, 'T1', 'S101');
+INSERT INTO horario_seccion VALUES ('MAT1', 'A', 2025, 1, 'P1', 3, 'T1', 'S101');
+INSERT INTO horario_seccion VALUES ('PROG1','A', 2025, 1, 'P4', 2, 'T2', 'S201');
+INSERT INTO horario_seccion VALUES ('PROG1','A', 2025, 1, 'P4', 4, 'T2', 'S201');
+INSERT INTO horario_seccion VALUES ('BD1',  'A', 2025, 1, 'P6', 1, 'S11','A');
+INSERT INTO horario_seccion VALUES ('BD1',  'A', 2025, 1, 'P6', 3, 'S11','A');
+INSERT INTO horario_seccion VALUES ('BD1',  'A', 2024, 2, 'P6', 2, 'S11','A');
+
+-- 15. Asignaciones
+-- Semestre actual 2025 ciclo 1
+INSERT INTO asignacion VALUES ('2020001','MAT1', 'A', 2025, 1, 45.00, 72.00);
+INSERT INTO asignacion VALUES ('2020002','MAT1', 'A', 2025, 1, 38.00, 65.00);
+INSERT INTO asignacion VALUES ('2021001','PROG1','A', 2025, 1, 40.00, 70.00);
+INSERT INTO asignacion VALUES ('2022001','MAT1', 'B', 2025, 1, 25.00, 50.00);
+-- Semestre pasado 2024 ciclo 2 (ya con notas finales)
+INSERT INTO asignacion VALUES ('2020001','MAT1', 'A', 2024, 2, 42.00, 75.00);
+INSERT INTO asignacion VALUES ('2020001','PROG1','A', 2024, 2, 38.00, 68.00);
+INSERT INTO asignacion VALUES ('2020002','BD1',  'A', 2024, 2, 35.00, 62.00);
+INSERT INTO asignacion VALUES ('2021001','MAT1', 'A', 2024, 2, 28.00, 55.00);
+
+COMMIT;

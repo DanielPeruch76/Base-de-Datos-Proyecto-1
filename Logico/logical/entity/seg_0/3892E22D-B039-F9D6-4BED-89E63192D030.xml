@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3892E22D-B039-F9D6-4BED-89E63192D030" name="carrera">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:36:44 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="B25DA379-5579-131B-A6CD-B28BC6B633BB">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:36:55 UTC</createdTime>
+<comment><![CDATA[id de la carrera]]></comment>
+<commentInRDBMS><![CDATA[id de la carrera]]></commentInRDBMS>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="907E08A7-8962-1282-870F-008D59F41EB4">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:39:24 UTC</createdTime>
+<comment><![CDATA[nombre de la carrerra]]></comment>
+<commentInRDBMS><![CDATA[nombre de la carrerra]]></commentInRDBMS>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo_unidad" id="C5E60BF8-5D32-4897-3191-B115D46005D5">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:41:07 UTC</createdTime>
+<comment><![CDATA[codigo de la unidad academica]]></comment>
+<generatorID>01547257-E80B-4A76-C53E-ABEED9194F4F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>AC280D75-5978-C1BF-E1CD-B41F0B0F01D2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id1" id="B9D00C21-D30D-2A88-99B8-7168A8E0CF61">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:52:46 UTC</createdTime>
+<comment><![CDATA[id inscripcion]]></comment>
+<generatorID>30BB3280-11DE-BA14-4074-FB46B9C9CD83</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>F9C1603E-259E-EC6B-4AE1-6BDAC1DC658C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id2" id="B868E107-0DD5-6EE0-C65A-399C71974894">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:27:11 UTC</createdTime>
+<comment><![CDATA[id del plan de carrera]]></comment>
+<generatorID>AEAF231A-1044-F87D-FD6B-7CF4E27EF772</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>283CDC1F-168E-C36E-075B-D5154FFE8506</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BD7BCC01-D35C-97DE-EA78-8BAC055EFB37" name="carrera PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:39:41 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B25DA379-5579-131B-A6CD-B28BC6B633BB</attributeRef>
+<attributeRef>C5E60BF8-5D32-4897-3191-B115D46005D5</attributeRef>
+<attributeRef>B9D00C21-D30D-2A88-99B8-7168A8E0CF61</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

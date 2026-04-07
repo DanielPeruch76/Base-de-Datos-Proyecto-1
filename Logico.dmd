@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Logico" id="5FC0D3D5-58A0-CD71-45DE-BBAD126BB356" version="3.5">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:30:50 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5FC0D3D5-58A0-CD71-45DE-BBAD126BB356</designId>
+</OSDM_Design>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4133FA36-7BA9-2B89-33C5-E813B8CA8322" containerWithKeyObject="546DE72E-3C8D-C7F4-F89E-65DCA379E58F" localFKIndex="FB259F2B-2046-02A8-2A25-94B58E5F3D87" name="salon_edificio_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>072CB4A1-4AB1-D468-2094-E5D577FC126D</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<referredTableLongName>edificio</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>072654FD-424E-4051-BBA6-91E943330547</referredTableID>
+<keyObject>16D67DE5-69F9-90A3-DEEE-F436765B2691</keyObject>
+<referredKeyID>16D67DE5-69F9-90A3-DEEE-F436765B2691</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>codigo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

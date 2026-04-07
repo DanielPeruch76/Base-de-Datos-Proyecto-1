@@ -1,0 +1,163 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3FC7175C-9791-2455-AF11-92D94D4F3BAC" name="dia">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>C9096F79-6DB8-0B02-FD6B-B01344EE7EDF</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="24923E28-A3EE-A028-6EAE-EB33ABDDA5CB">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>F32C8A0E-F3C0-27F2-2AFD-3D56920D3F2F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_dia" id="5F2DF1E8-B892-DFAC-91EA-295AAA9FEECD">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>E3959E1A-640E-1260-D065-53B962380094</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="horario_seccion_id" id="BC340924-6F76-484C-73D0-BA7EF5F9DD2C">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>0532AA69-7EA4-44CB-86F4-2420A693FF4B</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="08E4715F-0B1F-0EB6-2941-8BF71B29B461"/>
+</associations>
+</Column>
+<Column name="horario_seccion_id1" id="DD02EA8D-A808-5786-75BD-93F47DA58363">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id del docente]]></comment>
+<generatorID>7150D081-0F61-6243-9A45-377C728E36B1</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="944E9C81-9521-7854-DA07-3F0E1EA37B9D"/>
+</associations>
+</Column>
+<Column name="horario_seccion_codigo" id="68A72B2D-1391-F734-023E-89EA3BA36E17">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>B60A2803-2811-9C54-1D23-5BEDFD87304E</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="F80ED856-A2BC-31DD-4AC0-16CCECCDDA1E"/>
+</associations>
+</Column>
+<Column name="horario_seccion_cod_periodo" id="CFF817C4-7AC1-DCA4-1AC4-B3AD485AA425">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>910E320A-7DEA-39C2-6129-0A492FFB7913</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="62FFBF8B-3341-A4A9-9581-F90097EEF469"/>
+</associations>
+</Column>
+<Column name="horario_seccion_id11" id="6081E430-48D8-5024-676D-0271FFE6E75C">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>D5F4A123-D454-08D2-87E3-6ED17CD2F229</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="488FB28B-BA2A-19BD-9824-964521755B2D"/>
+</associations>
+</Column>
+<Column name="horario_seccion_carnet" id="F8C8F549-42AB-008E-C8D1-C2595535E065">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[carnet del estudiante]]></comment>
+<generatorID>B97AFF71-6F14-1E97-05BB-BAF43E999C02</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95E9E580-69CB-30F1-FD47-6BEB914CA419" referredColumn="E24E1F2F-A080-8306-134C-3129F3E2BA9B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="535A0C52-A00B-378A-00DC-94414A80B453" name="dia_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>4E0EAE1F-DBE3-5DE6-4609-7D498EBB368B</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24923E28-A3EE-A028-6EAE-EB33ABDDA5CB"/>
+<colUsage columnID="BC340924-6F76-484C-73D0-BA7EF5F9DD2C"/>
+<colUsage columnID="DD02EA8D-A808-5786-75BD-93F47DA58363"/>
+<colUsage columnID="68A72B2D-1391-F734-023E-89EA3BA36E17"/>
+<colUsage columnID="CFF817C4-7AC1-DCA4-1AC4-B3AD485AA425"/>
+<colUsage columnID="6081E430-48D8-5024-676D-0271FFE6E75C"/>
+<colUsage columnID="F8C8F549-42AB-008E-C8D1-C2595535E065"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E451CEE3-11CD-F312-D964-AA2B879F60F5" name="dia_horario_seccion_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>73AED70C-60EB-87F0-66D4-E5903A9B9FF6</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BC340924-6F76-484C-73D0-BA7EF5F9DD2C"/>
+<colUsage columnID="DD02EA8D-A808-5786-75BD-93F47DA58363"/>
+<colUsage columnID="68A72B2D-1391-F734-023E-89EA3BA36E17"/>
+<colUsage columnID="6081E430-48D8-5024-676D-0271FFE6E75C"/>
+<colUsage columnID="F8C8F549-42AB-008E-C8D1-C2595535E065"/>
+<colUsage columnID="CFF817C4-7AC1-DCA4-1AC4-B3AD485AA425"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D106F0B8-DB42-A3A4-0CE5-98F89C155CDF" containerWithKeyObject="070A5D52-6ACF-D27D-0D37-7D6866CF0CDE" localFKIndex="6143FF1C-3CA9-C575-7FB4-AA4810A65961" name="pensum_carrera_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>BDBCEE02-972C-1D5B-2B93-24CC1E0E5B80</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<referredTableLongName>carrera</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DA066861-35A2-A2A5-DDEB-75BD26709633</referredTableID>
+<keyObject>CF1A38C4-F261-6E80-5E84-AED512A4ABEB</keyObject>
+<referredKeyID>CF1A38C4-F261-6E80-5E84-AED512A4ABEB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id,unidad_academica_codigo_unidad,inscripcion_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

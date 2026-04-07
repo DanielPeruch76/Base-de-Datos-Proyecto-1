@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DD92D319-1C44-1E61-D9EC-14A7D93EA60B" containerWithKeyObject="546DE72E-3C8D-C7F4-F89E-65DCA379E58F" localFKIndex="3E848096-EC3D-3C6E-7646-C1A76E50C011" name="salon_horario_seccion_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>BFC8E612-360F-C00A-9564-8921AEFAC255</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<referredTableLongName>horario_seccion</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3F7F5D4D-592A-6AAF-0263-E1A2BB263FC5</referredTableID>
+<keyObject>D9272AF5-B2B9-D032-D842-0D76F029569E</keyObject>
+<referredKeyID>D9272AF5-B2B9-D032-D842-0D76F029569E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id,seccion_id,seccion_codigo,seccion_id1,seccion_carnet,periodo_cod_periodo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

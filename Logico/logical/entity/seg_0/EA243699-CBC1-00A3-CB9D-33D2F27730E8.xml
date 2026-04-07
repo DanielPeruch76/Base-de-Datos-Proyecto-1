@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EA243699-CBC1-00A3-CB9D-33D2F27730E8" name="docente">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:31:29 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="06F02D78-6F06-A135-379A-B23138AC6106">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:31:34 UTC</createdTime>
+<comment><![CDATA[id del docente]]></comment>
+<commentInRDBMS><![CDATA[id del docente]]></commentInRDBMS>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="A86D4C10-3547-AE76-DC96-90AACECB36D1">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:31:56 UTC</createdTime>
+<comment><![CDATA[nombre del docente]]></comment>
+<commentInRDBMS><![CDATA[nombre del docente]]></commentInRDBMS>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sueldo_mensual" id="3AC6ED9C-7F75-B681-02CD-8DC5EAFFEF7A">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:32:13 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id1" id="9F0A7922-E103-3C6B-E3B0-905F14E06AFD">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:55:13 UTC</createdTime>
+<generatorID>5C57D0E2-9CED-408C-5402-64A76EBD4D4F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>8D165539-11A9-C271-CDCD-42161697B958</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="carnet" id="FCCE95C7-AB4F-6AED-C0D6-799537A74DB8">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:55:13 UTC</createdTime>
+<comment><![CDATA[carnet del estudiante]]></comment>
+<generatorID>5C57D0E2-9CED-408C-5402-64A76EBD4D4F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>925F6C14-2918-826F-E142-42C93CBA3B26</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A2345503-652E-641F-EA31-AD8D071CBC99" name="docente PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:31:47 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>06F02D78-6F06-A135-379A-B23138AC6106</attributeRef>
+<attributeRef>9F0A7922-E103-3C6B-E3B0-905F14E06AFD</attributeRef>
+<attributeRef>FCCE95C7-AB4F-6AED-C0D6-799537A74DB8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

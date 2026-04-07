@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E26E813F-7270-271F-AAF8-7431B362CBE3" name="pensum_cod_curso_fk">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pensum_id" id="2CCEF598-E807-24B2-6A1D-EA6FDA47F4B8">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D18C5F7-3E34-4B93-7CF0-283681F12350" referredColumn="4DA0E5A9-3527-62C4-C6FA-B0E34BFE734F"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_id" id="E16C7ED3-FF6F-4D94-C3BB-2202D0791C10">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D18C5F7-3E34-4B93-7CF0-283681F12350" referredColumn="97BE9945-D11F-5334-51DC-020DB6C9758C"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_unidad_academica_codigo_unidad" id="588CEDD0-8252-0494-C30D-84C8AE612E58">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D18C5F7-3E34-4B93-7CF0-283681F12350" referredColumn="B335FED8-083D-0C7E-9380-BA89992DD3E8"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_inscripcion_id" id="D5A4B7B6-9C53-8D3A-D9F9-6A11ECE49457">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D18C5F7-3E34-4B93-7CF0-283681F12350" referredColumn="0B4569B1-2DDD-C9BF-2314-688288E1F92E"/>
+</associations>
+</Column>
+<Column name="curso_codigo" id="83B2035D-99FD-A034-90D0-19FA528AB6A4">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9A70EC90-0E22-697E-2D14-9F4C3697C945" referredColumn="B5782EA5-3DC4-10FC-06A5-B4389C8895C8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E6233614-9D9E-2BA2-ADEB-CA61F0B9EA20" name="pensum_cod_curso_fk_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2CCEF598-E807-24B2-6A1D-EA6FDA47F4B8"/>
+<colUsage columnID="E16C7ED3-FF6F-4D94-C3BB-2202D0791C10"/>
+<colUsage columnID="588CEDD0-8252-0494-C30D-84C8AE612E58"/>
+<colUsage columnID="D5A4B7B6-9C53-8D3A-D9F9-6A11ECE49457"/>
+<colUsage columnID="83B2035D-99FD-A034-90D0-19FA528AB6A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01259A7B-392A-66ED-CEBA-761842B250E9" name="pensum_cod_curso_fk_pensum_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>755B881D-7244-9F30-6FB5-10F3B1D08301</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2CCEF598-E807-24B2-6A1D-EA6FDA47F4B8"/>
+<colUsage columnID="E16C7ED3-FF6F-4D94-C3BB-2202D0791C10"/>
+<colUsage columnID="588CEDD0-8252-0494-C30D-84C8AE612E58"/>
+<colUsage columnID="D5A4B7B6-9C53-8D3A-D9F9-6A11ECE49457"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9A0D1D8A-6129-1C33-BA35-FA340237A16A" name="pensum_cod_curso_fk_curso_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>755B881D-7244-9F30-6FB5-10F3B1D08301</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="83B2035D-99FD-A034-90D0-19FA528AB6A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

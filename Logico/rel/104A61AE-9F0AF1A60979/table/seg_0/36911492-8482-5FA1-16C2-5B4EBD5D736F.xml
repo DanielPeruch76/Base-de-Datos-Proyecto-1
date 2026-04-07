@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="36911492-8482-5FA1-16C2-5B4EBD5D736F" name="estudiante">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>B69E297A-4BBE-257F-DAF2-381BBBFA50D7</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="carnet" id="529527D6-F5A9-CEFA-0C6F-29BB257856E0">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[carnet del estudiante]]></comment>
+<commentInRDBMS><![CDATA[carnet del estudiante]]></commentInRDBMS>
+<generatorID>E5FD7E9E-E40D-726A-AA70-E70AB65B05E0</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="CB5A6800-82ED-5588-B4A7-61224215AFE6">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[nombre del estudiante]]></comment>
+<commentInRDBMS><![CDATA[nombre del estudiante]]></commentInRDBMS>
+<generatorID>406636B4-60A3-88C6-A7CB-226243C0EAB9</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ingreso_familiar" id="D928D64A-4712-6F23-5CC1-0F908F7341B2">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[ingreso familiar del estudiante]]></comment>
+<commentInRDBMS><![CDATA[ingreso familiar del estudiante]]></commentInRDBMS>
+<generatorID>3F0DF256-654F-3D62-68E8-EB197CE6C460</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_nacimiento" id="C44887D6-60ED-1CC9-40C8-3274A6DBBD00">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[fecha de nacimiento del estudiante]]></comment>
+<commentInRDBMS><![CDATA[fecha de nacimiento del estudiante]]></commentInRDBMS>
+<generatorID>421C2001-F1E6-F985-CC83-B2C6CC8C8977</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="inscripcion_id" id="D238CBDF-4E42-F873-C4CA-3E7E51E5F784">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id inscripcion]]></comment>
+<generatorID>7A31F403-1F19-7F31-15AA-152D70CA51F4</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0B3635E8-3227-CADE-07CB-46832CB58756" referredColumn="7C9837EF-1EE7-AB45-D997-D166876CEE59"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BCBB17DC-3999-2F43-B72D-57AD22BD2AF1" name="estudiante_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>51CCBB2F-C96D-F4C4-09F2-57C7BB40C7A5</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="529527D6-F5A9-CEFA-0C6F-29BB257856E0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5841F374-F94E-2355-5E1E-124A2889FE59" name="estudiante_inscripcion_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>5383E416-3E92-F955-5287-B526D21DAD8F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D238CBDF-4E42-F873-C4CA-3E7E51E5F784"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

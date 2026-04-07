@@ -1,0 +1,52 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="84373E47-2598-52F1-C157-C65D48827420" name="inscripcion">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>11117886-D1B8-99EE-1A63-9DDADE484DFB</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="7C9837EF-1EE7-AB45-D997-D166876CEE59">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id inscripcion]]></comment>
+<commentInRDBMS><![CDATA[id inscripcion]]></commentInRDBMS>
+<generatorID>F9C1603E-259E-EC6B-4AE1-6BDAC1DC658C</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inscripcion" id="066D5165-1813-7A97-3F8D-87A8BB18CF97">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[fecha de inscripcion]]></comment>
+<commentInRDBMS><![CDATA[fecha de inscripcion]]></commentInRDBMS>
+<generatorID>5672637A-764A-9024-D87D-C7270D1D9A5D</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="05ABED39-491A-18E3-453E-4A5B0ACEAC66" name="inscripcion_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>C07F96E2-04E2-CBCF-A682-C3A524C75DA6</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7C9837EF-1EE7-AB45-D997-D166876CEE59"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

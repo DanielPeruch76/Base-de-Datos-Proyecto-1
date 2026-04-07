@@ -1,0 +1,34 @@
+WITH plan_sistemas AS (
+    SELECT cod_carrera, cod_plan, creditos_necesarios
+    FROM plan
+    WHERE cod_carrera = 'ISYST'
+),
+cursos_obligatorios AS (
+    SELECT p.codigo_carrera, p.codigo_plan, p.cod_curso, p.num_creditos, p.nota_aprobacion
+    FROM pensum p
+    JOIN plan_sistemas ps ON p.codigo_carrera = ps.cod_carrera AND p.codigo_plan = ps.cod_plan
+    WHERE p.obligatorio = 'S'
+),
+estudiantes_aprobados AS (
+    SELECT a.carnet, a.id_curso,
+           MAX(a.nota) AS nota_max
+    FROM asignacion a
+    WHERE a.nota >= 61
+    GROUP BY a.carnet, a.id_curso
+)
+SELECT e.nombre,
+       ROUND(AVG(ap.nota_max), 2) AS promedio,
+       SUM(co.num_creditos) AS creditos_ganados
+FROM estudiante e
+JOIN estudiantes_aprobados ap ON e.carnet = ap.carnet
+JOIN cursos_obligatorios co ON ap.cod_curso = co.codigo_curso
+WHERE NOT EXISTS (
+    SELECT 1 FROM cursos_obligatorios co2
+    WHERE NOT EXISTS (
+        SELECT 1 FROM estudiantes_aprobados ap2
+        WHERE ap2.num_carnet = e.num_carnet
+          AND ap2.cod_curso = co2.cod_curso
+    )
+)
+GROUP BY e.num_carnet, e.nombre_completo
+HAVING SUM(co.num_creditos) >= (SELECT creditos_necesarios FROM plan_sistemas);

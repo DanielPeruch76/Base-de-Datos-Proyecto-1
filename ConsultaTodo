@@ -1,0 +1,130 @@
+WITH carreras_plan AS (
+    SELECT cod_carrera, cod_plan, creditos_necesarios
+    FROM plan
+),
+cursos_obligatorios_por_plan AS (
+    SELECT p.cod_carrera, p.cod_plan, p.cod_curso, p.num_creditos
+    FROM pensum p
+    WHERE p.obligatorio = 'S'
+),
+estudiantes_aprobados AS (
+    SELECT num_carnet, cod_curso, MAX(nota) AS nota_max
+    FROM asignacion
+    WHERE nota >= 60
+    GROUP BY num_carnet, cod_curso
+),
+estudiante_carrera_cierra AS (
+    SELECT e.num_carnet, c.cod_carrera, c.nombre_carrera,
+           cp.creditos_necesarios
+    FROM estudiante e
+    CROSS JOIN carrera c
+    JOIN carreras_plan cp ON c.cod_carrera = cp.cod_carrera
+    WHERE NOT EXISTS (
+        SELECT 1 FROM cursos_obligatorios_por_plan co
+        WHERE co.cod_carrera = c.cod_carrera
+          AND co.cod_plan = cp.cod_plan
+          AND NOT EXISTS (
+              SELECT 1 FROM estudiantes_aprobados ea
+              WHERE ea.num_carnet = e.num_carnet
+                AND ea.cod_curso = co.cod_curso
+          )
+    )
+)
+SELECT ec.nombre_completo,
+       ec.nombre_carrera,
+       ROUND(AVG(ea.nota_max), 2) AS promedio,
+       SUM(co2.num_creditos) AS creditos_ganados
+FROM estudiante_carrera_cierra ec
+JOIN estudiantes_aprobados ea ON ec.num_carnet = ea.num_carnet
+JOIN cursos_obligatorios_por_plan co2 ON ec.cod_carrera = co2.cod_carrera
+                                      AND ea.cod_curso = co2.cod_curso
+GROUP BY ec.num_carnet, ec.nombre_completo, ec.nombre_carrera
+HAVING SUM(co2.num_creditos) >= ec.creditos_necesarios;
+
+
+
+
+
+
+
+
+-------------------------------
+
+
+-- Parámetros: :anio_pasado, :ciclo_pasado (ej. 2025, 1)
+WITH carrera_sistemas AS (
+    SELECT cod_carrera FROM carrera WHERE nombre_carrera = 'Ingeniería en Ciencias y Sistemas'
+),
+cursos_sistemas AS (
+    SELECT DISTINCT p.cod_curso
+    FROM pensum p
+    WHERE p.cod_carrera = (SELECT cod_carrera FROM carrera_sistemas)
+),
+docentes_semestre_pasado AS (
+    SELECT DISTINCT s.cod_docente
+    FROM seccion s
+    JOIN cursos_sistemas cs ON s.cod_curso = cs.cod_curso
+    WHERE s.anio = :anio_pasado AND s.ciclo = :ciclo_pasado
+),
+estudiantes_con_docente AS (
+    SELECT DISTINCT a.num_carnet
+    FROM asignacion a
+    JOIN seccion s ON a.cod_curso = s.cod_curso
+                  AND a.cod_seccion = s.cod_seccion
+                  AND a.anio = s.anio
+                  AND a.ciclo = s.ciclo
+    WHERE a.nota >= 60
+      AND s.cod_docente IN (SELECT cod_docente FROM docentes_semestre_pasado)
+)
+SELECT e.nombre_completo
+FROM estudiante e
+WHERE e.num_carnet IN (SELECT num_carnet FROM estudiantes_con_docente);
+
+
+
+
+
+
+--------------------------
+
+-- Parámetro: :carnet_estudiante (ej. '202100123')
+WITH estudiante_referencia AS (
+    SELECT num_carnet
+    FROM estudiante
+    WHERE num_carnet = :carnet_estudiante
+      AND EXISTS (  -- verifica que haya cerrado al menos una carrera
+          SELECT 1 FROM plan p
+          WHERE NOT EXISTS (
+              SELECT 1 FROM pensum pe
+              WHERE pe.cod_carrera = p.cod_carrera
+                AND pe.cod_plan = p.cod_plan
+                AND pe.obligatorio = 'S'
+                AND NOT EXISTS (
+                    SELECT 1 FROM asignacion a
+                    WHERE a.num_carnet = :carnet_estudiante
+                      AND a.cod_curso = pe.cod_curso
+                )
+          )
+      )
+),
+cursos_estudiante AS (
+    SELECT DISTINCT cod_curso
+    FROM asignacion
+    WHERE num_carnet = :carnet_estudiante
+),
+otros_estudiantes AS (
+    SELECT DISTINCT a.num_carnet
+    FROM asignacion a
+    WHERE a.num_carnet != :carnet_estudiante
+      AND NOT EXISTS (
+          SELECT 1 FROM cursos_estudiante ce
+          WHERE NOT EXISTS (
+              SELECT 1 FROM asignacion a2
+              WHERE a2.num_carnet = a.num_carnet
+                AND a2.cod_curso = ce.cod_curso
+          )
+      )
+)
+SELECT e.nombre_completo
+FROM estudiante e
+WHERE e.num_carnet IN (SELECT num_carnet FROM otros_estudiantes);

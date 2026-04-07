@@ -1,0 +1,190 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0195AA15-32E5-5D01-2EC2-88532F9FA0A8" name="plan">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>31FC9C7D-ADFC-3ED5-8B82-CEB4D0ADA6A4</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="7969BD67-954E-07F6-767E-3AE31F75BD84">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id del plan de carrera]]></comment>
+<commentInRDBMS><![CDATA[id del plan de carrera]]></commentInRDBMS>
+<generatorID>283CDC1F-168E-C36E-075B-D5154FFE8506</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="2ED00600-2086-61B5-837D-A22DA24E6D8C">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[nombre del plan]]></comment>
+<commentInRDBMS><![CDATA[nombre del plan]]></commentInRDBMS>
+<generatorID>758B48E5-2459-8172-3AD5-91D212A0EA83</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="anio_inicio" id="E2F6127F-4957-92C5-BF16-B117AA131305">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[anio del inicio]]></comment>
+<commentInRDBMS><![CDATA[anio del inicio]]></commentInRDBMS>
+<generatorID>B7B2EDD3-C9F2-8635-2768-9BC0EDA3D06A</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ciclo_inicio" id="17BB23E4-B9F1-949F-F3D8-ED30EFCAD779">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[ciclo de inicio]]></comment>
+<commentInRDBMS><![CDATA[ciclo de inicio]]></commentInRDBMS>
+<generatorID>A552C013-2954-95EA-4690-F72AA4D80902</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="anio_fin" id="34649D95-3200-7EBE-3824-DBADA7BDE50F">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[anio de finalizacion del plan]]></comment>
+<commentInRDBMS><![CDATA[anio de finalizacion del plan]]></commentInRDBMS>
+<generatorID>6D9A288B-62A4-5DF0-E3DC-64B35D3E5015</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ciclo_fin" id="C1D01C80-38FF-A9ED-365B-7A46E3079513">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>C8870413-9457-7120-32BE-D70AFEDBB4C6</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="creditos_necesarios" id="4C811DBA-BE0E-92D3-1603-C6ECE036ABB9">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[creditos necesarios en el plan]]></comment>
+<generatorID>DECADAA5-8811-90FD-FD97-7CFB2D0EAB9D</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pensum_id" id="3408C93B-ABF6-37FB-25B1-B9CEB90AADDC">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>E1F072E2-D8FE-89F7-7FC3-E81B7EA74A5F</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71CE8562-C29A-7C80-1DE5-9955DF895997" referredColumn="4DA0E5A9-3527-62C4-C6FA-B0E34BFE734F"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_id" id="E2FD69EB-9D4B-55FE-70C9-5B5FABEAD8B2">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id de la carrera]]></comment>
+<generatorID>1F5ECF1B-AC96-CE35-8BA7-E86E4F3B8A81</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71CE8562-C29A-7C80-1DE5-9955DF895997" referredColumn="97BE9945-D11F-5334-51DC-020DB6C9758C"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_unidad_academica_codigo_unidad" id="9DAFF728-60DA-9AC7-D76E-48BC9F2290D9">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[codigo de la unidad academica]]></comment>
+<generatorID>8831C12A-4968-62A2-019E-DBB2F20F87A4</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71CE8562-C29A-7C80-1DE5-9955DF895997" referredColumn="B335FED8-083D-0C7E-9380-BA89992DD3E8"/>
+</associations>
+</Column>
+<Column name="pensum_carrera_inscripcion_id" id="2CF48795-B99F-BC88-7849-855823DA9278">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[id inscripcion]]></comment>
+<generatorID>AE365D08-29B0-B8E9-5207-D7AA50C9C456</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71CE8562-C29A-7C80-1DE5-9955DF895997" referredColumn="0B4569B1-2DDD-C9BF-2314-688288E1F92E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A1695F34-5361-6DDA-372D-BD65A3897065" name="plan_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>8927F755-FF77-9875-D1DB-C8E65A9ABE4E</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7969BD67-954E-07F6-767E-3AE31F75BD84"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BB29E8C-9969-56D8-1608-D51FAEE34DB6" name="plan_pensum_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>56FD2426-F6EB-F493-63A9-1DBE4A062C6B</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3408C93B-ABF6-37FB-25B1-B9CEB90AADDC"/>
+<colUsage columnID="E2FD69EB-9D4B-55FE-70C9-5B5FABEAD8B2"/>
+<colUsage columnID="9DAFF728-60DA-9AC7-D76E-48BC9F2290D9"/>
+<colUsage columnID="2CF48795-B99F-BC88-7849-855823DA9278"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

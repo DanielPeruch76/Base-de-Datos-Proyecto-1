@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="horario_cod_dia_fk" directorySegmentName="seg_0" id="73AED70C-60EB-87F0-66D4-E5903A9B9FF6">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:51:16 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<sourcePk>A5366B9B-6FE7-5729-2898-8A94C395F391</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3967D9AA-C9D7-58E7-B6C4-30C229E56E93</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C9096F79-6DB8-0B02-FD6B-B01344EE7EDF</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="seccion_cod_curso_fk" directorySegmentName="seg_0" id="0AEB84D9-BD55-A5A2-3FB5-6A7EB2F6A6A0">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:43:45 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<sourcePk>95276EB3-D740-8CF8-4217-BC57F003F5F2</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0E4FC397-DCDF-06FC-EA84-BC511877EBDB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5552413C-576C-9D3E-205E-8CF318AD2278</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

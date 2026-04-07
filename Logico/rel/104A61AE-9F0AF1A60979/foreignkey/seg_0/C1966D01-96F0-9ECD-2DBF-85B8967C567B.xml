@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C1966D01-96F0-9ECD-2DBF-85B8967C567B" containerWithKeyObject="627717DE-ADE4-79E9-B6A8-0A48C903F676" localFKIndex="6CA5396D-C752-7810-DB50-46582A441EEF" name="asignacion_estudiante_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>2236DD0C-6E81-CAF7-C14F-92CBC3B90C4B</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<referredTableLongName>estudiante</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>36911492-8482-5FA1-16C2-5B4EBD5D736F</referredTableID>
+<keyObject>BCBB17DC-3999-2F43-B72D-57AD22BD2AF1</keyObject>
+<referredKeyID>BCBB17DC-3999-2F43-B72D-57AD22BD2AF1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>carnet</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

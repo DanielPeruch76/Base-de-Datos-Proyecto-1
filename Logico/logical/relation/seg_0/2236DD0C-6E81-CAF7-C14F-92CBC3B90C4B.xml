@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="asignacion_cod_est_fk" directorySegmentName="seg_0" id="2236DD0C-6E81-CAF7-C14F-92CBC3B90C4B">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:53:55 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<sourcePk>51CCBB2F-C96D-F4C4-09F2-57C7BB40C7A5</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B69E297A-4BBE-257F-DAF2-381BBBFA50D7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F6AA7FA7-9C0E-9475-04D4-75E9AC8B3EA6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

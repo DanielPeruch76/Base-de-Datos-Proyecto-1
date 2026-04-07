@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1C9D5CA2-B916-918A-87EB-AA159E9F9A2A" containerWithKeyObject="DA066861-35A2-A2A5-DDEB-75BD26709633" localFKIndex="791AE7F5-0A67-965D-6C58-A1717C300CE8" name="carrera_plan_FK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>AEAF231A-1044-F87D-FD6B-7CF4E27EF772</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<referredTableLongName>plan</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0195AA15-32E5-5D01-2EC2-88532F9FA0A8</referredTableID>
+<keyObject>A1695F34-5361-6DDA-372D-BD65A3897065</keyObject>
+<referredKeyID>A1695F34-5361-6DDA-372D-BD65A3897065</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

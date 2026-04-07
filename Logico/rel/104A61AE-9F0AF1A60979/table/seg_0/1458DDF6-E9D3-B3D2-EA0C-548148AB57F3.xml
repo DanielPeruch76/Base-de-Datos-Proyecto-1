@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1458DDF6-E9D3-B3D2-EA0C-548148AB57F3" name="unidad_academica">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>F9F1984F-D33D-E1C7-B5D8-DD28BC182214</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo_unidad" id="856D1553-44D4-6666-D136-05F92BF5D518">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[codigo de la unidad academica]]></comment>
+<commentInRDBMS><![CDATA[codigo de la unidad academica]]></commentInRDBMS>
+<generatorID>AC280D75-5978-C1BF-E1CD-B41F0B0F01D2</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="563A9365-8264-91DB-4E8F-777C1B101261">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<comment><![CDATA[nombre de la unidad academica]]></comment>
+<commentInRDBMS><![CDATA[nombre de la unidad academica]]></commentInRDBMS>
+<generatorID>8C2AC222-10ED-C494-D33E-1C475F9245D0</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0871BF75-A344-8556-D037-9D5888B6C858" name="unidad_academica_PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 11:13:08 UTC</createdTime>
+<generatorID>232B546C-FF09-4679-3EAC-24F10ABDFDDF</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="856D1553-44D4-6666-D136-05F92BF5D518"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

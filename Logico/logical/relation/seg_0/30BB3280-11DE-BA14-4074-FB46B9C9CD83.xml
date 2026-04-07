@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="incripcion_carrera_fk" directorySegmentName="seg_0" id="30BB3280-11DE-BA14-4074-FB46B9C9CD83">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 09:52:46 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<sourcePk>C07F96E2-04E2-CBCF-A682-C3A524C75DA6</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>11117886-D1B8-99EE-1A63-9DDADE484DFB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3892E22D-B039-F9D6-4BED-89E63192D030</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="plan_codigo_carrera_fk" directorySegmentName="seg_0" id="AEAF231A-1044-F87D-FD6B-7CF4E27EF772">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:26:45 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<sourcePk>BD7BCC01-D35C-97DE-EA78-8BAC055EFB37</sourcePk>
+<targetPk>8927F755-FF77-9875-D1DB-C8E65A9ABE4E</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>3892E22D-B039-F9D6-4BED-89E63192D030</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>31FC9C7D-ADFC-3ED5-8B82-CEB4D0ADA6A4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

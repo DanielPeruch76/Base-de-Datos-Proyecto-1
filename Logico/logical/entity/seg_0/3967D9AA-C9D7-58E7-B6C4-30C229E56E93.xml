@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3967D9AA-C9D7-58E7-B6C4-30C229E56E93" name="horario_seccion">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:44:35 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="2E51B091-70F1-7837-4B6E-461AE8DE4150">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:44:41 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id1" id="F325D4D6-5DA5-DC18-760D-1D67B9B305D5">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:47:22 UTC</createdTime>
+<comment><![CDATA[id del docente]]></comment>
+<generatorID>1CA96776-B9CF-3E21-6AE5-B8535487225C</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>1D4A340C-7C4F-9919-FE9B-6430464A38B0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo" id="0986719C-23CD-7864-9A8E-B88F147CC57E">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:47:22 UTC</createdTime>
+<generatorID>1CA96776-B9CF-3E21-6AE5-B8535487225C</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>E6095269-80CE-FC05-5EA4-69AD875DC6BB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_periodo" id="A6097C29-93F6-661A-9737-D0BC30D7A27A">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:48:52 UTC</createdTime>
+<generatorID>81E708ED-2A5D-11F7-60AE-0AFF195A290E</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>4020A476-AC85-403F-2543-73465BEF4CC3</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id11" id="C9AF9167-E208-8AE9-44FE-71ECF40551B6">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:55:13 UTC</createdTime>
+<generatorID>1CA96776-B9CF-3E21-6AE5-B8535487225C</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>8A084AAA-24EA-AA92-F447-992A50B6C9E2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="carnet" id="4FC2D43A-016B-6C02-ABB4-60A84E643775">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:55:13 UTC</createdTime>
+<comment><![CDATA[carnet del estudiante]]></comment>
+<generatorID>1CA96776-B9CF-3E21-6AE5-B8535487225C</generatorID>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<referedAttribute>24749BF4-A913-B401-6142-E011ACAF2D89</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A5366B9B-6FE7-5729-2898-8A94C395F391" name="horario_seccion PK">
+<createdBy>danie</createdBy>
+<createdTime>2026-04-07 10:46:11 UTC</createdTime>
+<ownerDesignName>Logico</ownerDesignName>
+<engineerTo>
+<item key="104A61AE-462D-68FD-954F-9F0AF1A60979" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2E51B091-70F1-7837-4B6E-461AE8DE4150</attributeRef>
+<attributeRef>F325D4D6-5DA5-DC18-760D-1D67B9B305D5</attributeRef>
+<attributeRef>0986719C-23CD-7864-9A8E-B88F147CC57E</attributeRef>
+<attributeRef>C9AF9167-E208-8AE9-44FE-71ECF40551B6</attributeRef>
+<attributeRef>4FC2D43A-016B-6C02-ABB4-60A84E643775</attributeRef>
+<attributeRef>A6097C29-93F6-661A-9737-D0BC30D7A27A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

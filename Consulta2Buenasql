@@ -1,0 +1,33 @@
+WITH ESTUDIANTES_SISTEMAS AS (
+    SELECT 
+        i.carnet, 
+        p.codigo_plan, 
+        p.codigo_carrera,
+        SUM(p.num_creditos) as creditos_ganados, 
+        AVG(a.nota) as promedio 
+    FROM inscripcion i
+    INNER JOIN asignacion a
+        ON i.carnet = a.carnet
+    INNER JOIN pensum p 
+        ON a.id_curso = p.codigo_curso AND i.id_carrera = p.codigo_carrera
+    WHERE a.nota >= p.nota_aprobacion AND a.zona >= p.zona_minima
+    GROUP BY i.carnet, p.codigo_plan, p.codigo_carrera
+), 
+PENSUM_SISTEMAS AS (
+    SELECT cod_carrera, cod_plan, creditos_necesarios 
+    FROM plan
+)
+SELECT 
+    e.nombre, 
+    es.promedio, 
+    es.creditos_ganados,
+    c.nombre_carrera
+FROM ESTUDIANTES_SISTEMAS es
+INNER JOIN PENSUM_SISTEMAS ps 
+    ON es.codigo_plan = ps.cod_plan AND es.codigo_carrera = ps.cod_carrera
+INNER JOIN estudiante e 
+    ON es.carnet = e.carnet
+INNER JOIN carrera c
+    ON ps.cod_carrera = c.id
+WHERE es.creditos_ganados >= ps.creditos_necesarios;
+
